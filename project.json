@@ -1,0 +1,24 @@
+{
+  "overview": "A phone-first Bitcoin solo mining odds calculator with live network and pool data, win simulation, workers heatmap, and social sharing. Built for solo miners who want to understand their real chances of finding a block.",
+  "features": [
+    "Solo mining odds calculator (1-in-X per block, day, year)",
+    "Live stats: network hashrate, difficulty, BTC price, pool data (30s refresh)",
+    "Jackpot meter with expected win time",
+    "Win Simulator: 30-day 4320-block Monte Carlo simulation with bar chart",
+    "Live Workers heatmap (conditional on BTC address)",
+    "Share to X, Farcaster, WhatsApp; download 800x450 PNG image",
+    "Dark mode with cream/blue design system",
+    "Deep link support for pre-filled calculator"
+  ],
+  "category": "finance-tools",
+  "tags": [
+    "bitcoin",
+    "mining",
+    "calculator",
+    "crypto",
+    "solo-mining",
+    "odds",
+    "hashrate"
+  ],
+  "last_updated": "2026-04-14T12:34:37.928Z"
+}
